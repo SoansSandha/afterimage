@@ -7,18 +7,18 @@ minSdk = "37"
 targetSdk = "37"
 # Bytecode level for every module; the build itself runs on Android Studio's bundled JBR.
 jvmTarget = "17"
-agp = "9.5.1"
+agp = "9.5.3"
 androidxActivity = "1.13.0"
 androidxCore = "1.19.1"
 androidxLifecycle = "2.11.0"
 # Pins every Compose library, Material 3 included.
-composeBom = "2026.09.00"
+composeBom = "2026.11.01"
 kotlin = "2.4.21"
 kotlinxCoroutines = "1.11.0"
 kover = "0.9.11"
 ktlint = "1.8.0"
 libxposed = "102.0.0"
-spotless = "8.11.0"
+spotless = "8.12.0"
 
 [libraries]
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidxActivity" }
